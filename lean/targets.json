@@ -9,5 +9,35 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261222-234305-5498-RingAntipodalTransferSumHalfPi",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "8f22842a89698db33d1b7bd9832ebcd96b97b88856199d09dd2aa438dbb22014",
+      "source": {
+        "revision": "0cb942d23384f90c269854778cd1534b8b2c28b9",
+        "path": "README.md",
+        "sha256": "a72ee15ea5335e72e1ff0684c26350302195f72c44afd6f42abed5b4c9ad3a0d",
+        "authors": [
+          "Shiloh Kiu",
+          "Tomasz Paterek",
+          "Arseni Goussev"
+        ],
+        "locator": "Page 9, Section V, second paragraph, Eq. (44), sum of the transfers through two antipodal points",
+        "prior_credit": "Shiloh Kiu, Tomasz Paterek and Arseni Goussev state the identity as Eq. (44) and prove it in Appendix B by showing that only the diagonal terms survive in the sum of the two transfers."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $N\\ge0$, all $c_{-N},\\dots,c_N\\in\\mathbb C$ and every angle $\\varphi$, $T_{QM}(\\varphi,\\pi/2)+T_{QM}(\\varphi+\\pi,\\pi/2)=2\\sum_{m=-N}^{N}m|c_m|^2$.",
+          "title": "Sum of the probability transfers through two antipodal points on a ring at alpha equal to pi over 2",
+          "value": "The identity is the first of the two antipodal relations from which the edition proves that the violation at alpha equal to pi over 2 is at most one half. Formalizing it checks the parity argument of Appendix B, in which the sinc factor vanishes at nonzero integer multiples of two pi."
+        },
+        "zh": {
+          "statement": "对每个 $N\\ge0$、所有 $c_{-N},\\dots,c_N\\in\\mathbb C$ 以及每个角 $\\varphi$，有 $T_{QM}(\\varphi,\\pi/2)+T_{QM}(\\varphi+\\pi,\\pi/2)=2\\sum_{m=-N}^{N}m|c_m|^2$。",
+          "title": "alpha 等于二分之 pi 时环上两个对径点处概率转移之和",
+          "value": "该恒等式是两个对径关系中的第一个，该版本由这两个关系证明 alpha 等于二分之 pi 时违背量至多为二分之一。形式化它可以检验附录 B 的奇偶性论证，其中 sinc 因子在二 pi 的非零整数倍处为零。"
+        }
+      }
+    }
+  }
 }
