@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Opposite indices with equal squares have a zero sum prefactor. The zero diagonal index has vanishing contribution as well.",
+      "clause": "source-claim",
+      "conclusion": "The sum of the antipodal transfers equals twice the signed first moment with no constant term or positive index restriction.",
+      "definitions": "The second transfer is translated by pi and the weighted diagonal uses signed angular index times squared modulus.",
+      "dependencies": "Appendix B equations B1 and B2 cancel odd differences by parity and the remaining unequal squares by zeros of sinc.",
+      "hypotheses": "No normalization is needed. The derivation in Appendix B is homogeneous of degree two on either side.",
+      "nonvacuity": "A single coefficient equal to one at index one gives sum two, distinguishing the factor from the mean alone.",
+      "quantifiers": "For every natural cutoff and real angle, arbitrary complex data on the corresponding integer interval are tested.",
+      "scope_and_credit": "The cited written proof covers the stated finite vectors term by term. The physical interpretation as a mean is correctly restricted to unit norm.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5b5c82882c1655f495ba913bfba36138dad5195a894fc0067dcb4522770c27ce",
+  "repository": "lean4human/L4H-20261222-234305-5498-RingAntipodalTransferSumHalfPi",
+  "reviewer_operation": "site-review-YmRFl7eU2Baa0ay5m4pfzLr78nAI4lfRRNIL3Dv6W_A",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "For every natural cutoff and real angle, arbitrary complex data on the corresponding integer interval are tested. The second transfer is translated by pi and the weighted diagonal uses signed angular index times squared modulus. No normalization is needed. The derivation in Appendix B is homogeneous of degree two on either side. The sum of the antipodal transfers equals twice the signed first moment with no constant term or positive index restriction.",
+  "source_digest": "a72ee15ea5335e72e1ff0684c26350302195f72c44afd6f42abed5b4c9ad3a0d",
+  "target_id": "proposition"
+}
