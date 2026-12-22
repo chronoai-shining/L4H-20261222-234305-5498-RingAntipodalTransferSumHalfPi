@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "8f22842a89698db33d1b7bd9832ebcd96b97b88856199d09dd2aa438dbb22014",
-      "source": {
-        "revision": "0cb942d23384f90c269854778cd1534b8b2c28b9",
-        "path": "README.md",
-        "sha256": "a72ee15ea5335e72e1ff0684c26350302195f72c44afd6f42abed5b4c9ad3a0d",
-        "authors": [
-          "Shiloh Kiu",
-          "Tomasz Paterek",
-          "Arseni Goussev"
-        ],
-        "locator": "Page 9, Section V, second paragraph, Eq. (44), sum of the transfers through two antipodal points",
-        "prior_credit": "Shiloh Kiu, Tomasz Paterek and Arseni Goussev state the identity as Eq. (44) and prove it in Appendix B by showing that only the diagonal terms survive in the sum of the two transfers."
-      },
       "reading": {
         "en": {
           "statement": "For every $N\\ge0$, all $c_{-N},\\dots,c_N\\in\\mathbb C$ and every angle $\\varphi$, $T_{QM}(\\varphi,\\pi/2)+T_{QM}(\\varphi+\\pi,\\pi/2)=2\\sum_{m=-N}^{N}m|c_m|^2$.",
@@ -37,7 +23,45 @@
           "title": "alpha 等于二分之 pi 时环上两个对径点处概率转移之和",
           "value": "该恒等式是两个对径关系中的第一个，该版本由这两个关系证明 alpha 等于二分之 pi 时违背量至多为二分之一。形式化它可以检验附录 B 的奇偶性论证，其中 sinc 因子在二 pi 的非零整数倍处为零。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "N equal to zero gives zero on both sides. The coefficients need not be normalized, and terms with m equal to minus n vanish because of the factor m plus n.",
+        "correspondence": {
+          "conclusion": "The transfer through phi plus the transfer through phi plus pi, both at alpha equal to pi over 2, equals twice the sum over m from minus N to N of m times the squared modulus of c m.",
+          "correspondence": "ringTransfer is the transfer of Eq. (17) for a state supported on the indices from minus N to N. The double sum is real because its terms come in conjugate pairs, so taking the real part of each term changes nothing, and Real.sinc is sin x over x with value one at zero. The right side is twice the mean angular momentum of Eq. (44), written as the sum of m times the squared modulus of c m without assuming normalization.",
+          "definitions": "ringTransfer N c phi alpha is alpha over pi times the double sum over m and n from minus N to N of m plus n times Real.sinc of alpha times m squared minus n squared times the real part of the conjugate of c m times c n times the exponential of minus i times m minus n times phi.",
+          "hypotheses": "N is a natural number, c assigns a complex number to each integer and phi is a real number.",
+          "reviewer": "site-review-YmRFl7eU2Baa0ay5m4pfzLr78nAI4lfRRNIL3Dv6W_A",
+          "scope": "Every finite superposition of angular momentum eigenstates on the ring and every angle, at alpha equal to pi over 2.",
+          "source_statement": "Page 9, Section V, second paragraph, Eq. (44), sum of the transfers through two antipodal points: $T_{QM}(\\varphi,\\pi/2)+T_{QM}(\\varphi+\\pi,\\pi/2)=2\\langle m\\rangle$"
+        },
+        "dependencies": "Mathlib with file-scope definitions of the quantum probability transfer through an angle as a finite double sum with Real.sinc, the classical upper bound with the ceiling of two m alpha over pi, the violation as their difference, the normalization of the amplitudes and, for the difference identity, the initial wave function as a finite Fourier sum.",
+        "domains": "N is a natural number, the coefficients are complex numbers indexed by the integers, of which those from minus N to N enter, and the angle is any real number.",
+        "evidence": {
+          "audit_sha256": "4ac03b74c99ed1b88385f0f934992feade8ca729e4a90c0f415ff51e61b220f4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5b5c82882c1655f495ba913bfba36138dad5195a894fc0067dcb4522770c27ce"
+        },
+        "nonvacuity": "The statement is an identity for every input. For c one equal to one and all other coefficients zero, both transfers equal one and the right side is two; for c zero and c one equal to the square root of one half, the transfers are one half plus and minus cosine phi over pi and both sides equal one.",
+        "preparer": "site-publication-0cb942d23384f90c269854778cd1534b8b2c28b9",
+        "reviewer": "site-review-YmRFl7eU2Baa0ay5m4pfzLr78nAI4lfRRNIL3Dv6W_A",
+        "source_sha256": "a72ee15ea5335e72e1ff0684c26350302195f72c44afd6f42abed5b4c9ad3a0d",
+        "target_digest": "8f22842a89698db33d1b7bd9832ebcd96b97b88856199d09dd2aa438dbb22014"
+      },
+      "source": {
+        "authors": [
+          "Shiloh Kiu",
+          "Tomasz Paterek",
+          "Arseni Goussev"
+        ],
+        "locator": "Page 9, Section V, second paragraph, Eq. (44), sum of the transfers through two antipodal points",
+        "path": "README.md",
+        "prior_credit": "Shiloh Kiu, Tomasz Paterek and Arseni Goussev state the identity as Eq. (44) and prove it in Appendix B by showing that only the diagonal terms survive in the sum of the two transfers.",
+        "revision": "0cb942d23384f90c269854778cd1534b8b2c28b9",
+        "sha256": "a72ee15ea5335e72e1ff0684c26350302195f72c44afd6f42abed5b4c9ad3a0d"
+      },
+      "state": "ready",
+      "target_digest": "8f22842a89698db33d1b7bd9832ebcd96b97b88856199d09dd2aa438dbb22014"
     }
   }
 }
